@@ -1,0 +1,26 @@
+﻿# Хувийн ажиллах өгөгдөл (key, session, log)
+workspace/
+*.env
+.env
+
+# Хамаарлууд (том, сэргээгддэг)
+node_modules/
+.venv/
+venv/
+
+# Python түр файлууд
+__pycache__/
+*.pyc
+
+# Тестийн түр файлууд
+*_min_req.*
+
+# --- Дадлагын ажил: хувийн/түр файлууд (push хийхгүй) ---
+workspace/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+*.env
